@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portafolio Profesional de Helena Herrera Hervás: Proyectos, Formación y contacto."
+    />
+    <meta name="author" content="Helena Herrera Hervás" />
+    <title>Portafolio Profesional | Helena Herrera Hervás</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Portafolio de Helena Herrera Hervás</h1>
+
+      <nav aria-label="Navegación principal del sitio">
+        <ul>
+          <li><a href="#sobre-mi">🧍‍♀️ Sobre mí</a></li>
+
+         <li><a href="#formacion">🧠 Formacion</a></li>
+
+          <li><a href="#proyectos">💼 Proyectos</a></li>
+
+          <li><a href="#contacto">📧 Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="sobre-mi" aria-labelledby="heading-sobre-mi">
+        <h2 id="heading-sobre-mi">🧍‍♀️ Sobre Mí</h2>
+        <p>
+          Hola, soy Helena Herrera Hervás, Analista senior de riesgo y fraude;
+          especializandome en Ciberseguridad. Por el camino he aprendido
+          desarrollo web que me ha ayudado a crear esta pagina web. Como no he
+          creado nada decente todavía, los ejemplos de abajo son falsos. Un
+          saludo a mi profesora Olga de Lenguaje de Marcas si está leyendo esto.
+        </p>
+
+        <img
+          src="imgs/perfil.jpeg"
+          alt="Retrato profesional de Helena Herrera Hervás"
+          width="50"
+        />
+    </section>
+     <section id="Formacion" aria-labelledby="heading-formacion">
+        <h2 id="heading-formacion">🧠 Formación</h2>
+          <dl>
+            <dt>HTML5 & Semántica</dt>
+            <dd>
+              <meter
+                value="90"
+                min="0"
+                max="100"
+                title="90% de dominio en HTML5"
+              >
+                90%
+              </meter>
+            </dd>
+
+            <dt>CSS3 & Flexbox/Grid</dt>
+            <dd>
+              <meter
+                value="80"
+                min="0"
+                max="100"
+                title="80% de dominio en CSS3"
+              >
+                80%
+              </meter>
+            </dd>
+
+            <dt>JavaScript Básico</dt>
+            <dd>
+              <progress value="50" max="100">50%</progress>
+            </dd>
+          </dl>
+      </section>
+      <hr />
+
+      <section id="proyectos" aria-labelledby="heading-proyectos">
+        <h2 id="heading-proyectos">💼 Proyectos Destacados</h2>
+
+        <article aria-labelledby="proj-recetas-titulo">
+          <h3 id="proj-recetas-titulo">App de Recetas Saludables</h3>
+
+          <figure>
+            <img
+              src="imgs/recetas.webp"
+              alt="Captura de pantalla de la app de recetas"
+              width="100"
+            />
+
+            <figcaption>Interfaz principal de la aplicación.</figcaption>
+          </figure>
+
+          <p>
+            Aplicación web que permite buscar y guardar recetas según tus
+            ingredientes disponibles. Desarrollada en
+            <time datetime="2024-10-15">Octubre de 2024</time>.
+          </p>
+
+          <a
+            href="https://play.google.com/store/apps/details?id=fr.recettetek&hl=en_US"
+            target="_blank"
+            aria-label="Ver proyecto App de Recetas Saludables"
+            >Ver proyecto</a
+          >
+        </article>
+
+        <article aria-labelledby="proj-ecommerce-titulo">
+          <h3 id="proj-ecommerce-titulo">Landing Page de E-commerce</h3>
+
+          <figure>
+            <img
+              src="imgs/ecommerce.png"
+              alt="Diseño de una landing page de venta de café"
+              width="300"
+            />
+
+            <figcaption>
+              Landing page minimalista para venta de café.
+            </figcaption>
+          </figure>
+
+          <p>
+            Diseño y maquetación de una landing page enfocada en la conversión
+            para un nuevo producto de café.
+          </p>
+
+          <a
+            href="https://www.cafegourmetencanarias.com/"
+            target="_blank"
+            aria-label="Ver proyecto Landing Page E-commerce"
+            >Ver proyecto</a
+          >
+        </article>
+
+        <article aria-labelledby="proj-datos-titulo">
+          <h3 id="proj-datos-titulo">Herramienta de Visualización de Datos</h3>
+          <p>
+            Una herramienta interactiva para filtrar y visualizar datos
+            complejos de forma intuitiva.
+          </p>
+
+          <div class="video-container">
+            <iframe
+              width="560"
+              src="https://www.youtube.com/embed/iFrXtJghNyM"
+              title="Herramientas de visualización de datos"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+              aria-label="Video de demostración del proyecto: Herramientas de visualización de datos"
+            ></iframe>
+          </div>
+        </article>
+      </section>
+
+      <aside aria-labelledby="aside-titulo">
+        <h3 id="aside-titulo">✨ Dato Curioso</h3>
+
+        <blockquote>
+          "El código limpio hace que el futuro mantenedor sea feliz. ¡Y ese
+          futuro mantenedor podrías ser tú!"
+        </blockquote>
+      </aside>
+
+      <hr />
+
+      <section id="contacto" aria-labelledby="heading-contacto">
+        <h2 id="heading-contacto">📧 Hablemos: Contacto</h2>
+
+        <form action="#" method="POST">
+          <p>
+            <label for="nombre">Nombre:</label>
+
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Tu nombre completo"
+              required
+              aria-required="true"
+            />
+          </p>
+
+          <p>
+            <label for="email">Email:</label>
+
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="ejemplo@correo.com"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="asunto">Asunto:</label>
+
+            <input
+              type="text"
+              id="asunto"
+              name="asunto"
+              placeholder="Motivo del mensaje"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="mensaje">Mensaje:</label>
+
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="5"
+              placeholder="Escribe tu mensaje aquí..."
+              required
+            ></textarea>
+          </p>
+
+          <button type="submit">Enviar Mensaje</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <small
+        >&copy; <time datetime="2025">2025</time> Helena H. Hervás. Todos los
+        derechos reservados.</small
+      >
+
+      <nav aria-label="Redes Sociales">
+        <ul>
+          <li>
+            <a href="https://github.com/Hell3n4" target="_blank">GitHub</a>
+          </li>
+
+          <li>
+            <a
+              href="https://www.linkedin.com/in/helena-herrera-0b79a427/"
+              target="_blank"
+              >LinkedIn</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>
